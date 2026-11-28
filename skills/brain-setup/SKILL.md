@@ -142,7 +142,7 @@ Ask: "Is that OK?" Write the answer word for word in `raw/me/<today>-onboarding-
 1. Ask if they have a GitHub account. If not, explain it is a free, private online backup, and wait while they make one at github.com. Never type their password; they sign in themselves.
 2. Check `gh` is installed (`gh --version`). If not, ask before installing it (from https://cli.github.com). Then they run `gh auth login` and sign in themselves in the browser.
 3. Show the plan and wait for "go": create a **private** repository named after FOLDER, connect it, and push. Confirm `.gitignore` lists `raw/old-system/claude-export/` before the first push.
-4. Ask before adding Duwan as a collaborator, so he can read the weekly summaries. His GitHub username: CONFIRM_WITH_DUWAN (ask the owner to get it from Duwan if it isn't written here).
+4. Ask before adding Duwan as a collaborator, so he can read the weekly summaries. His GitHub username: `duwanjustin-claude`.
 
 ## Step 7: Prove it works
 
