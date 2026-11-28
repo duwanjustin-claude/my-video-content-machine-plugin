@@ -4,7 +4,7 @@ By Duwan Justin. Sets up and runs a Company Brain (a folder of your business kno
 
 ## Install (one time, in Terminal)
 
-This repository is private. First accept the GitHub invite from Duwan, then sign in once with `gh auth login` (get `gh` from https://cli.github.com if it isn't installed).
+On a new Mac, first install Apple's developer tools (they include git): `xcode-select --install`.
 
 ```
 claude plugin marketplace add duwanjustin-claude/my-video-content-machine-plugin
