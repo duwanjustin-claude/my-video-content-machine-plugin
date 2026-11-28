@@ -1,6 +1,6 @@
 ---
 name: ask-the-brain
-description: Answer a question about the business using only the Company Brain, with the page after each fact, and say plainly when the brain does not cover it. Run when the owner asks about their own business ("what's our...", "who are our...", "what did we decide about...", "what does my brain say"), or runs /company-brain:ask-the-brain. Also runs on "check that": re-checks the last answer fact by fact.
+description: Answer a question about the business using only the Company Brain, with the page after each fact, and say plainly when the brain does not cover it. Run when the owner asks about their own business ("what's our...", "who are our...", "what did we decide about...", "what does my brain say"), or runs /my-video-content-machine:ask-the-brain. Also runs on "check that": re-checks the last answer fact by fact.
 ---
 
 # Ask the brain

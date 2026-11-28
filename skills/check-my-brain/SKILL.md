@@ -1,6 +1,6 @@
 ---
 name: check-my-brain
-description: Report-only health check of the Company Brain: pages not updated in 30 days, pages missing from the index, broken [[links]], orphan pages, contradictions between pages, and files in the wrong place. Changes nothing until the owner picks fixes. Run when the owner says "check my brain", runs /company-brain:check-my-brain, or about once a month.
+description: Report-only health check of the Company Brain: pages not updated in 30 days, pages missing from the index, broken [[links]], orphan pages, contradictions between pages, and files in the wrong place. Changes nothing until the owner picks fixes. Run when the owner says "check my brain", runs /my-video-content-machine:check-my-brain, or about once a month.
 ---
 
 # Check my brain

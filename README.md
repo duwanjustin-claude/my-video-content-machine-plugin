@@ -1,12 +1,12 @@
-# Company Brain plugin
+# My Video Content Machine (Company Brain plugin)
 
 By Duwan Justin. Sets up and runs a Company Brain (a folder of your business knowledge that Claude reads first) inside Claude Code, and keeps itself up to date.
 
 ## Install (one time, in Terminal)
 
 ```
-claude plugin marketplace add <github-name>/company-brain-plugin
-claude plugin install company-brain@company-brain
+claude plugin marketplace add <github-name>/my-video-content-machine-plugin
+claude plugin install my-video-content-machine@my-video-content-machine
 ```
 
 Then open Claude in your home folder and say: **set up my brain**.
@@ -31,12 +31,12 @@ Then open Claude in your home folder and say: **set up my brain**.
 ## Updates
 
 The plugin checks for a newer version at most once an hour when Claude starts or closes, and updates in the background.
-To freeze your version: create the file `~/.company-brain/no-auto-update`.
+To freeze your version: create the file `~/.my-video-content-machine/no-auto-update`.
 To update by hand:
 
 ```
-claude plugin marketplace update company-brain
-claude plugin update company-brain@company-brain
+claude plugin marketplace update my-video-content-machine
+claude plugin update my-video-content-machine@my-video-content-machine
 ```
 
 ## For Duwan: shipping an update

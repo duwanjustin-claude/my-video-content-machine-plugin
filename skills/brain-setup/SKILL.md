@@ -1,6 +1,6 @@
 ---
 name: brain-setup
-description: Build a new Company Brain for a business on this computer, from an interview and any past work (a Claude chat export, existing folders), in the Karpathy LLM Wiki pattern. Run when the owner says "set up my brain", "start my company brain", runs /company-brain:brain-setup, or when no knowledge-map.md exists yet and they ask to get started. Not for adding to a brain that already exists (use file-this).
+description: Build a new Company Brain for a business on this computer, from an interview and any past work (a Claude chat export, existing folders), in the Karpathy LLM Wiki pattern. Run when the owner says "set up my brain", "start my company brain", runs /my-video-content-machine:brain-setup, or when no knowledge-map.md exists yet and they ask to get started. Not for adding to a brain that already exists (use file-this).
 ---
 
 ## Before Step 0: four answers

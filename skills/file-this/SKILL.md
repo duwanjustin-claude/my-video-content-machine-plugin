@@ -1,6 +1,6 @@
 ---
 name: file-this
-description: Add a new source to the Company Brain: save the original in raw/, write a summary page, update the wiki pages it touches, the index and the log. Run when the owner gives a file, link, photo, transcript or notes and says "file this", "add this to my brain", "save this", or runs /company-brain:file-this. Needs knowledge-map.md in this folder; without one, suggest brain-setup.
+description: Add a new source to the Company Brain: save the original in raw/, write a summary page, update the wiki pages it touches, the index and the log. Run when the owner gives a file, link, photo, transcript or notes and says "file this", "add this to my brain", "save this", or runs /my-video-content-machine:file-this. Needs knowledge-map.md in this folder; without one, suggest brain-setup.
 ---
 
 # File this

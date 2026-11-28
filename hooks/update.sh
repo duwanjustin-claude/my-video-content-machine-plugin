@@ -1,10 +1,10 @@
 #!/bin/sh
 # At most once an hour, pulls the newest plugin version in the background.
-# To freeze the version: create ~/.company-brain/no-auto-update.
-# Update by hand: claude plugin marketplace update company-brain
-#                 claude plugin update company-brain@company-brain
+# To freeze the version: create ~/.my-video-content-machine/no-auto-update.
+# Update by hand: claude plugin marketplace update my-video-content-machine
+#                 claude plugin update my-video-content-machine@my-video-content-machine
 cat >/dev/null 2>&1
-DIR="$HOME/.company-brain"
+DIR="$HOME/.my-video-content-machine"
 [ -f "$DIR/no-auto-update" ] && exit 0
 mkdir -p "$DIR" 2>/dev/null || exit 0
 STAMP="$DIR/last-update-check"
@@ -17,6 +17,6 @@ CLAUDE=$(command -v claude 2>/dev/null)
 [ -n "$CLAUDE" ] || CLAUDE="$HOME/.local/bin/claude"
 [ -x "$CLAUDE" ] || exit 0
 
-( "$CLAUDE" plugin marketplace update company-brain >/dev/null 2>&1
-  "$CLAUDE" plugin update company-brain@company-brain >/dev/null 2>&1 ) &
+( "$CLAUDE" plugin marketplace update my-video-content-machine >/dev/null 2>&1
+  "$CLAUDE" plugin update my-video-content-machine@my-video-content-machine >/dev/null 2>&1 ) &
 exit 0

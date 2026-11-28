@@ -1,6 +1,6 @@
 ---
 name: weekly-summary
-description: Make the week's usage summary (sessions, days used, skills used, requests nothing covered), show it to the owner, and save it to their private GitHub copy unless they say not to. Run when the session note says a weekly summary is due, when the owner says "weekly summary" or runs /company-brain:weekly-summary. "Pause my usage summary" stops it; "resume my usage summary" starts it again.
+description: Make the week's usage summary (sessions, days used, skills used, requests nothing covered), show it to the owner, and save it to their private GitHub copy unless they say not to. Run when the session note says a weekly summary is due, when the owner says "weekly summary" or runs /my-video-content-machine:weekly-summary. "Pause my usage summary" stops it; "resume my usage summary" starts it again.
 ---
 
 # Weekly summary
@@ -13,7 +13,7 @@ description: Make the week's usage summary (sessions, days used, skills used, re
 1. Find the brain (the folder with `knowledge-map.md`). Call it ROOT.
 2. Run the plugin's script; never count by hand:
    `sh "${CLAUDE_PLUGIN_ROOT}/hooks/summary.sh" "ROOT"`
-   If `CLAUDE_PLUGIN_ROOT` is empty, find the script with `ls ~/.claude/plugins/cache/company-brain/company-brain/*/hooks/summary.sh | tail -1`.
+   If `CLAUDE_PLUGIN_ROOT` is empty, find the script with `ls ~/.claude/plugins/cache/my-video-content-machine/my-video-content-machine/*/hooks/summary.sh | tail -1`.
 3. Ask the owner two short questions and add the answers under "Owner notes":
    - "Did the brain save you time on anything this week? Roughly how long?"
    - "Anything that didn't work or you wish it did?"

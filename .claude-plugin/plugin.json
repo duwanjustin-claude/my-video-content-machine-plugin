@@ -1,14 +1,14 @@
 {
-  "name": "company-brain",
+  "name": "my-video-content-machine",
   "version": "0.1.0",
-  "description": "Your Company Brain: setup, filing, answers from your own files, a monthly check, and a weekly usage summary. Updates itself.",
+  "description": "My Video Content Machine by Duwan Justin. Your Company Brain: setup, filing, answers from your own files, a monthly check, and a weekly usage summary. Updates itself.",
   "author": {
     "name": "Duwan Justin",
     "url": "https://duwanjustin.com"
   },
   "homepage": "https://duwanjustin.com",
   "license": "UNLICENSED",
-  "keywords": ["company-brain", "knowledge-base", "small-business"],
+  "keywords": ["my-video-content-machine", "knowledge-base", "small-business"],
   "hooks": {
     "SessionStart": [
       {
