@@ -1,0 +1,46 @@
+# Company Brain plugin
+
+By Duwan Justin. Sets up and runs a Company Brain (a folder of your business knowledge that Claude reads first) inside Claude Code, and keeps itself up to date.
+
+## Install (one time, in Terminal)
+
+```
+claude plugin marketplace add <github-name>/company-brain-plugin
+claude plugin install company-brain@company-brain
+```
+
+Then open Claude in your home folder and say: **set up my brain**.
+
+## What's inside
+
+| Skill | Say |
+|---|---|
+| `brain-setup` | "set up my brain" |
+| `file-this` | "file this" |
+| `ask-the-brain` | any question about your business |
+| `check-my-brain` | "check my brain" (about once a month) |
+| `weekly-summary` | runs on its own once a week |
+
+## What it records (and what it never does)
+
+- Inside your brain folder only, in `.brain-usage/`: when a session starts and ends, which skill ran, and a one-line note when you ask for something nothing covers yet.
+- Never: your chats, your files, your customers, or your numbers.
+- Once a week you see a short summary. Unless you say "don't send this one", it saves to your private GitHub copy, where Duwan reads it.
+- Pause any time: "pause my usage summary". Resume: "resume my usage summary".
+
+## Updates
+
+The plugin checks for a newer version at most once an hour when Claude starts or closes, and updates in the background.
+To freeze your version: create the file `~/.company-brain/no-auto-update`.
+To update by hand:
+
+```
+claude plugin marketplace update company-brain
+claude plugin update company-brain@company-brain
+```
+
+## For Duwan: shipping an update
+
+1. Change the skill or hook.
+2. Raise `version` in `.claude-plugin/plugin.json` (0.1.0 to 0.1.1).
+3. Commit and push. Every client has it within about an hour of opening Claude.

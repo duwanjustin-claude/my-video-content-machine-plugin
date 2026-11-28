@@ -1,0 +1,39 @@
+{
+  "name": "company-brain",
+  "version": "0.1.0",
+  "description": "Your Company Brain: setup, filing, answers from your own files, a monthly check, and a weekly usage summary. Updates itself.",
+  "author": {
+    "name": "Duwan Justin",
+    "url": "https://duwanjustin.com"
+  },
+  "homepage": "https://duwanjustin.com",
+  "license": "UNLICENSED",
+  "keywords": ["company-brain", "knowledge-base", "small-business"],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" session_start", "timeout": 5 },
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-context.sh\"", "timeout": 5 },
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" session_end", "timeout": 5 },
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" skill", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

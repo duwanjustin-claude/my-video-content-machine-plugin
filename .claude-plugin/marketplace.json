@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "company-brain",
+  "owner": {
+    "name": "Duwan Justin",
+    "url": "https://duwanjustin.com"
+  },
+  "description": "Duwan Justin's Company Brain plugin for client businesses.",
+  "plugins": [
+    {
+      "name": "company-brain",
+      "source": "./",
+      "description": "Company Brain setup, filing, answers, monthly check, and weekly usage summary."
+    }
+  ]
+}
