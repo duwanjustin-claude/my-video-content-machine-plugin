@@ -1,6 +1,6 @@
 {
   "name": "my-video-content-machine",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "My Video Content Machine by Duwan Justin. Your Company Brain: setup, filing, answers from your own files, a monthly check, and a weekly usage summary. Updates itself.",
   "author": {
     "name": "Duwan Justin",
@@ -8,22 +8,46 @@
   },
   "homepage": "https://duwanjustin.com",
   "license": "UNLICENSED",
-  "keywords": ["my-video-content-machine", "knowledge-base", "small-business"],
+  "keywords": [
+    "my-video-content-machine",
+    "knowledge-base",
+    "small-business"
+  ],
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" session_start", "timeout": 5 },
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-context.sh\"", "timeout": 5 },
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"", "timeout": 5 }
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" session_start",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-context.sh\"",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"",
+            "timeout": 5
+          }
         ]
       }
     ],
     "SessionEnd": [
       {
         "hooks": [
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" session_end", "timeout": 5 },
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"", "timeout": 5 }
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/flush.sh\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/update.sh\"",
+            "timeout": 5
+          }
         ]
       }
     ],
@@ -31,7 +55,11 @@
       {
         "matcher": "Skill",
         "hooks": [
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" skill", "timeout": 5 }
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/log.sh\" skill",
+            "timeout": 5
+          }
         ]
       }
     ]

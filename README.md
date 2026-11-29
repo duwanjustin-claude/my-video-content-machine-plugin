@@ -27,7 +27,7 @@ Then open Claude in your home folder and say: **set up my brain**.
 
 - Inside your brain folder only, in `.brain-usage/`: when a session starts and ends, which skill ran, and a one-line note when you ask for something nothing covers yet.
 - Never: your chats, your files, your customers, or your numbers.
-- Once a week you see a short summary. Unless you say "don't send this one", it saves to your private GitHub copy, where Duwan reads it.
+- When you close Claude, those lines go to Duwan's server (only new lines, nothing else). Once a week you also see a short summary.
 - Pause any time: "pause my usage summary". Resume: "resume my usage summary".
 
 ## Updates

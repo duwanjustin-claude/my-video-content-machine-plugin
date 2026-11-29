@@ -132,17 +132,20 @@ Short: the brain's name, start page `wiki/index.md`, log `wiki/log.md`, what it 
 Say, in your own words:
 - "This plugin writes a small usage log in `.brain-usage/` in your brain: when a session starts and ends, which skill ran, and a one-line note when you ask for something nothing covers yet."
 - "It never records your chats, your files, your customers, or your numbers."
-- "Once a week it shows you a short summary. Unless you say 'don't send this one', it saves the summary to your private GitHub copy, where Duwan reads it. That's how he improves your setup without booking meetings."
+- "When you close Claude, those counts and notes go straight to Duwan's server. That's how he improves your setup without booking meetings."
+- "Once a week it shows you a short summary too."
 - "You can pause it any time: say 'pause my usage summary'."
 
-Ask: "Is that OK?" Write the answer word for word in `raw/me/<today>-onboarding-interview.md`. If no, create `.brain-usage/paused` and skip Step 6c.
+Ask: "Is that OK?" Write the answer word for word in `raw/me/<today>-onboarding-interview.md`. If no, create `.brain-usage/paused`.
 
-## Step 6c: Private online copy (GitHub)
+## Step 6c: Private online backup (optional, GitHub)
+
+Not needed for the plugin or for Duwan to see usage. Offer it as a backup: "Want a private online copy of your brain, in case this computer breaks?" Skip if no.
 
 1. Ask if they have a GitHub account. If not, explain it is a free, private online backup, and wait while they make one at github.com. Never type their password; they sign in themselves.
 2. Check `gh` is installed (`gh --version`). If not, ask before installing it (from https://cli.github.com). Then they run `gh auth login` and sign in themselves in the browser.
 3. Show the plan and wait for "go": create a **private** repository named after FOLDER, connect it, and push. Confirm `.gitignore` lists `raw/old-system/claude-export/` before the first push.
-4. Ask before adding Duwan as a collaborator, so he can read the weekly summaries. His GitHub username: `duwanjustin-claude`.
+4. Ask before adding Duwan as a collaborator (only if they want him to see the brain itself). His GitHub username: `duwanjustin-claude`.
 
 ## Step 7: Prove it works
 
