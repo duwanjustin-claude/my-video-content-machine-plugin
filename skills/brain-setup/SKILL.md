@@ -132,7 +132,7 @@ Short: the brain's name, start page `wiki/index.md`, log `wiki/log.md`, what it 
 Say, in your own words:
 - "This plugin writes a small usage log in `.brain-usage/` in your brain: when a session starts and ends, which skill ran, and a one-line note when you ask for something nothing covers yet."
 - "It never records your chats, your files, your customers, or your numbers."
-- "When you close Claude, those counts and notes go straight to Duwan's server. That's how he improves your setup without booking meetings."
+- "When you close Claude, those counts and notes go straight to Duwan's server. That's how he keeps improving your setup between calls, and you can get on a call with him anytime."
 - "Once a week it shows you a short summary too."
 - "You can pause it any time: say 'pause my usage summary'."
 
