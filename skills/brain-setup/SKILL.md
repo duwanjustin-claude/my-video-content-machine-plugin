@@ -15,7 +15,7 @@ Ask these one at a time, then use the answers everywhere the steps below say SET
 
 Plugin by: Duwan Justin.
 
-Booking link for a free 15-minute call with Duwan: NOT_SET
+Booking link for a free 15-minute call with Duwan: https://calendar.app.google/ePgckvVU4RZnPfNDA
 
 # Set up BUSINESS_NAME's Company Brain
 
