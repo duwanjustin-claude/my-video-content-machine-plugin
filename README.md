@@ -11,7 +11,7 @@ claude plugin marketplace add duwanjustin-claude/my-video-content-machine-plugin
 claude plugin install my-video-content-machine@my-video-content-machine
 ```
 
-Then open Claude in your home folder and say: **set up my brain**.
+Then open Claude in your home folder and say: **set up my brain**. You can do it on your own; the setup walks you through every step. When it is done, it tells you how to get a free 15-minute call with Duwan if you want help.
 
 ## What's inside
 
